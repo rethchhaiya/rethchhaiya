@@ -14,7 +14,7 @@
 
 ## 🏆 GitHub Trophies
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=rethchhaiya&theme=tokyonight&no-frame=true&row=1&column=7)
+![Trophies](https://gitshine.com/trophy?username=rethchhaiya&theme=onedark&no-frame=true&row=1&column=7)
 
 ---
 
