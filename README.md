@@ -1,18 +1,18 @@
-# 👋 Hi, I'm Reth Chhaiya
+#  Hi, I'm Reth Chhaiya
 
 ### Aspiring Software Engineer | IT Student
 
-💻 Passionate about software development and building useful applications.
+ Passionate about software development and building useful applications.
 
-- 🎓 Studying Information Technology Engineering
-- 🌱 Currently learning Java, Spring Boot, Python, and React
-- 🔭 Working on Full-Stack Web Development projects
-- 🎯 Goal: Become a Professional Software Engineer
-- ⚡ Interested in Backend Development and Game Development
+-  Studying Information Technology Engineering
+-  Currently learning Java, Spring Boot, Python, and React
+-  Working on Full-Stack Web Development projects
+-  Goal: Become a Professional Software Engineer
+-  Interested in Backend Development and Game Development
 
 ---
 
-## 🏆 GitHub Trophies
+##  GitHub Trophies
 
 ![Trophies](https://gitshine.com/trophy?username=rethchhaiya&theme=onedark&no-frame=true&row=1&column=7)
 
@@ -35,7 +35,7 @@
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 | Project | Description | Technology |
 |---|---|---|
@@ -47,7 +47,7 @@
 
 ---
 
-## 📫 Connect With Me
+##  Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/rethchhaiya)
 
